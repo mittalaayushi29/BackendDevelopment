@@ -228,14 +228,6 @@ This experiment consolidates the previously separate Experiment 13(A) and Experi
 
 ### Experiment 14 – Backend Development
 
-Practical implementation of backend programming concepts and web application development.
-
-The experiment files and implementation details are available in the corresponding directory.
-
-[View Experiment 14](Lab/Experiment%2014/)
-
-### Experiment 15 – Backend Development
-
 Additional laboratory work demonstrating backend development concepts and practical programming techniques.
 
 **Directory:** `Lab/EXPERIMENT 15/`
@@ -260,7 +252,7 @@ Additional coursework and practical assignments involving backend development co
 
 **Directory:** `THEORY/ASSIGNMENT-2/`
 
-[View Assignment 2](THEORY/ASSIGNMENT-2/)
+[View Assignment 2](./THEORY/ASSIGNMENT-2/REPORT.MD)
 
 ### Backend Project
 
