@@ -22,16 +22,15 @@ This repository demonstrates practical implementations of frontend development, 
 | 07–08 | JavaScript ES6+ and DOM Manipulation (Combined) | [View Experiment 7–8](Lab/EXPERIMENT%207-8%20COMBINED/index.html) |
 | 12(A) | Node.js Fundamentals and Core Modules | [View Experiment 12(A)](Lab/Experiment_12_a/) |
 | 12(B) | Sessions and Cookies | [View Experiment 12(B)](Lab/EXPERIMENT%2012%28B%29/) |
-| 13 | Backend Development (Combined) | [View Experiment 13](Lab/experiment%2013/) |
-| 14 | Backend Development Practical | [View Experiment 14](Lab/Experiment%2014/) |
-| 15 | Backend Development Practical | [View Experiment 15](Lab/EXPERIMENT%2015/) |
+| 13 | Backend Development (Combined) | [View Experiment 13](./Lab/EXPERIMENT%2013(a)/REPORT.MD) |
+| 14 | Backend Development Practical | [View Experiment 15](Lab/EXPERIMENT%2015/) |
 
 ### Theory Assignments and Projects
 
 | No. | Project / Assignment | Files |
 |:---:|---|---|
 | 01 | Theory Assignment 1 | [View Assignment 1](THEORY/ASSIGNMENT%20-1/) |
-| 02 | Theory Assignment 2 | [View Assignment 2](THEORY/ASSIGNMENT-2/) |
+| 02 | Theory Assignment 2 | [View Assignment 2](./THEORY/ASSIGNMENT-2/REPORT.MD) |
 | 03 | Backend Project | [View Backend Project](THEORY/backend-project/) |
 | 04 | Java and Docker Project | [View Java-Docker](THEORY/java-docker/) |
 
