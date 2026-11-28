@@ -6,23 +6,25 @@ A collection of laboratory experiments, practical exercises, and assessment proj
 
 ### Theory
 
-- [Theory materials](./THEORY/)
-
+- [Theory materials]
+1. Assignment-1[Assignment-1](./THEORY/ASSIGNMENT%20-1/index.html)
+2. Assignment-2[Assignment-2]()
+3. backend-project[backend-project](./THEORY/backend-project/package-lock.json)
 ### Laboratory Experiments
 
 | Experiment | Topic | Files |
 |---|---|---|
-| 01 | HTML5 Elements | [Experiment 1](./Lab/MidExam%20cms%20project/README.md) |
+| 01 | HTML5 Elements | [Experiment 1](./Lab/LAB%201/experiment1.html) |
 | 02 | Cascading Style Sheets | [Experiment 2](./Lab/LAB%202/index.html) |
-| 03 | Responsive Web Design | [Experiment 3](./Lab/LAB%203/) |
-| 04 | Bootstrap and Tailwind CSS | [Experiment 4](./Lab/EXPERIMENT%204/) |
-| 05 | JavaScript Arrays, Objects and Functions | [Experiment 5](./Lab/EXPERIMENT%205/) |
+| 03 | Responsive Web Design | [Experiment 3](./Lab/LAB%203/index.html) |
+| 04 | Bootstrap and Tailwind CSS | [Experiment 4](./Lab/EXPERIMENT%204/tailwind.html) |
+| 05 | JavaScript Arrays, Objects and Functions | [Experiment 5](./Lab/EXPERIMENT%205/index.html) |
 | 07–08 | **JavaScript ES6+ and DOM Manipulation (Combined)** | [Experiment 7–8](./Lab/EXPERIMENT%207-8%20COMBINED/index.html) |
-| 12(A) | Sessions and Cookies | [Experiment 12(A)](./Lab/EXPERIMENT%2012(A)/) |
+| 12(A) | Sessions and Cookies | [Experiment 12(A)](./Lab/Experiment_12_a/README.md) |
 | 12(B) | Sessions and Cookies | [Experiment 12(B)](./Lab/EXPERIMENT%2012(B)/) |
 | 13(A) | Backend Development Lab | [Experiment 13(A)](./Lab/EXPERIMENT%2013(a)/) |
 | 13(B) | Backend Development Lab | [Experiment 13(B)](./Lab/EXPERIEMENT%2013(b)/) |
-| 14 | Backend Development Lab | [Experiment 14](./Lab/Experiment%2014/README.md) |
+| 14 | Backend Development Lab | [Experiment 14](./Lab/Experiment%2014/) |
 
 > **Note:** Navigation links retain the existing folder names supplied for this repository. The Experiment 01 link currently points to the CMS project README; verify that it is the intended location.
 
