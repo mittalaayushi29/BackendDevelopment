@@ -31,8 +31,7 @@ This repository demonstrates practical implementations of frontend development, 
 |:---:|---|---|
 | 01 | Theory Assignment 1 | [View Assignment 1](THEORY/ASSIGNMENT%20-1/) |
 | 02 | Theory Assignment 2 | [View Assignment 2](./THEORY/ASSIGNMENT-2/REPORT.MD) |
-| 03 | Backend Project | [View Backend Project](THEORY/backend-project/) |
-| 04 | Java and Docker Project | [View Java-Docker](./THEORY/java-docker/Hello.java) |
+| 03 | Java and Docker Project | [View Java-Docker](./THEORY/java-docker/Hello.java) |
 
 ### Assessment Project
 
