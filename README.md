@@ -17,13 +17,13 @@ This repository demonstrates practical implementations of frontend development, 
 | 01 | HTML5 Elements | [View Experiment 1](Lab/LAB%201/experiment1.html) |
 | 02 | Cascading Style Sheets | [View Experiment 2](Lab/LAB%202/index.html) |
 | 03 | Responsive Web Design | [View Experiment 3](Lab/LAB%203/index.html) |
-| 04 | Bootstrap and Tailwind CSS | [View Experiment 4](./Lab/EXPERIMENT%204/report.md) |
+| 04 | Bootstrap and Tailwind CSS | [View Experiment 4](./Lab/EXPERIMENT%204/index.html) |
 | 05 | JavaScript Arrays, Objects and Functions | [View Experiment 5](Lab/EXPERIMENT%205/index.html) |
 | 07–08 | JavaScript ES6+ and DOM Manipulation (Combined) | [View Experiment 7–8](Lab/EXPERIMENT%207-8%20COMBINED/index.html) |
 | 12(A) | Node.js Fundamentals and Core Modules | [View Experiment 12(A)](Lab/Experiment_12_a/) |
 | 12(B) | Sessions and Cookies | [View Experiment 12(B)](Lab/EXPERIMENT%2012%28B%29/) |
-| 13 | Backend Development (Combined) | [View Experiment 13](./Lab/EXPERIMENT%2013(a)/REPORT.MD) |
-| 14 | Backend Development Practical | [View Experiment 14](./Lab/EXPERIMENT%2015/README.md) |
+| 13 | Backend Development (Combined) | [View Experiment 13](./Lab/EXPERIMENT%2013(a)/connect.js) |
+| 14 | Backend Development Practical | [View Experiment 14](./Lab/EXPERIMENT%2015/manage.py) |
 
 ### Theory Assignments and Projects
 
