@@ -37,7 +37,7 @@ This repository demonstrates practical implementations of frontend development, 
 ### Assessment Project
 
 1. [Mid-Semester Simple Blog CMS](Lab/MidExam%20cms%20project/)
-2. [End-Semester ](./Lab/END%20EXAM/docker-data/todos.json)
+2. [End-Semester ](./Lab/END%20EXAM/app.js)
 
 A database-driven content management system developed using Python, Flask, MongoDB, and Jinja2.
 
