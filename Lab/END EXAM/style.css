@@ -1,0 +1,13 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 650px;
+  margin: 50px auto;
+  padding: 20px;
+}
+h1 { color: #2563eb; }
+input { padding: 10px; }
+button { padding: 10px; cursor: pointer; margin: 3px; }
+li { margin: 12px 0; }
+.note { color: #555; font-size: 0.9rem; }
+#list { padding-left: 24px; }
+.task-label { overflow-wrap: anywhere; }
