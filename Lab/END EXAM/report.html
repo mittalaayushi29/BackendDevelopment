@@ -1,0 +1,632 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 15 | Django To-Do Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+    <div class="hero-content">
+        <span class="eyebrow">BACKEND DEVELOPMENT LABORATORY</span>
+        <h1>Experiment 15</h1>
+        <h2>Django To-Do Application</h2>
+        <p>Web Application Development using Django, SQLite and MVT Architecture</p>
+
+        <div class="student-details">
+            <div>
+                <span>Student Name</span>
+                <strong>Aayushi Mittal</strong>
+            </div>
+            <div>
+                <span>SAP ID</span>
+                <strong>590012595</strong>
+            </div>
+            <div>
+                <span>Institution</span>
+                <strong>UPES Dehradun</strong>
+            </div>
+            <div>
+                <span>Course</span>
+                <strong>Backend Development</strong>
+            </div>
+        </div>
+    </div>
+</header>
+
+<nav class="navigation">
+    <a href="#objective">Objectives</a>
+    <a href="#theory">Theory</a>
+    <a href="#setup">Setup</a>
+    <a href="#structure">Structure</a>
+    <a href="#implementation">Implementation</a>
+    <a href="#testing">Testing</a>
+    <a href="#challenges">Challenges</a>
+    <a href="#conclusion">Conclusion</a>
+</nav>
+
+<main class="container">
+
+    <section class="card">
+        <h2>01. Experiment Number</h2>
+        <p>Laboratory Experiment 15</p>
+    </section>
+
+    <section class="card">
+        <h2>02. Title</h2>
+        <p>
+            Design and Development of a Web-Based To-Do Application
+            using Django Web Framework, SQLite Database,
+            MVT Pattern, and Static File Management.
+        </p>
+
+        <div class="tags">
+            <span>Python</span>
+            <span>Django</span>
+            <span>SQLite</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>CRUD</span>
+            <span>MVT</span>
+        </div>
+    </section>
+
+    <section class="card" id="objective">
+        <h2>03. Objectives</h2>
+
+        <ol>
+            <li>Install, configure and initialize a Django web project using SQLite.</li>
+            <li>Understand Django's project directory structure and configuration files.</li>
+            <li>Implement the Model-View-Template architectural pattern.</li>
+            <li>Define database models using Django ORM.</li>
+            <li>Apply database migrations to create database tables.</li>
+            <li>Implement Create, Read, Update and Delete operations.</li>
+            <li>Understand URL routing and CSRF protection.</li>
+            <li>Integrate CSS using Django static file management.</li>
+            <li>Implement reusable templates using template inheritance and inclusion.</li>
+        </ol>
+    </section>
+
+    <section class="card" id="theory">
+        <h2>04. Theory</h2>
+
+        <h3>4.1 Django Framework</h3>
+
+        <p>
+            Django is a high-level Python web framework that
+            simplifies the development of secure and maintainable
+            web applications. It provides built-in features for
+            database management, URL routing, template rendering
+            and administration.
+        </p>
+
+        <h3>4.2 Model-View-Template Architecture</h3>
+
+        <div class="architecture">
+            <div class="architecture-box">
+                <h4>Model</h4>
+                <p>Database schema and ORM operations</p>
+            </div>
+
+            <span class="arrow">&#8596;</span>
+
+            <div class="architecture-box">
+                <h4>View</h4>
+                <p>Business logic and request processing</p>
+            </div>
+
+            <span class="arrow">&#8596;</span>
+
+            <div class="architecture-box">
+                <h4>Template</h4>
+                <p>HTML presentation and user interface</p>
+            </div>
+        </div>
+
+        <ul>
+            <li>
+                <strong>Model:</strong> Defines database structures
+                using Python classes and Django ORM.
+            </li>
+            <li>
+                <strong>View:</strong> Handles HTTP requests,
+                processes application logic and returns responses.
+            </li>
+            <li>
+                <strong>Template:</strong> Displays dynamic data
+                using HTML and Django Template Language.
+            </li>
+            <li>
+                <strong>URL Dispatcher:</strong> Maps incoming URLs
+                to their corresponding view functions.
+            </li>
+        </ul>
+
+        <h3>4.3 Django ORM and Migrations</h3>
+
+        <p>
+            Django's Object-Relational Mapper allows developers
+            to interact with databases using Python instead of
+            writing raw SQL queries.
+        </p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Command / Concept</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>makemigrations</td>
+                    <td>Generates migration files based on model changes.</td>
+                </tr>
+                <tr>
+                    <td>migrate</td>
+                    <td>Applies database schema changes.</td>
+                </tr>
+                <tr>
+                    <td>QuerySet</td>
+                    <td>Represents a collection of database records.</td>
+                </tr>
+                <tr>
+                    <td>SQLite</td>
+                    <td>Lightweight relational database used by the application.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>4.4 Template Modularization</h3>
+
+        <ul>
+            <li>
+                <code>&#123;% extends %&#125;</code>:
+                Inherits a common parent template.
+            </li>
+            <li>
+                <code>&#123;% include %&#125;</code>:
+                Includes reusable template components.
+            </li>
+            <li>
+                <code>&#123;% block content %&#125;</code>:
+                Defines customizable content sections.
+            </li>
+            <li>
+                <code>&#123;% load static %&#125;</code>:
+                Enables access to static resources.
+            </li>
+            <li>
+                <code>&#123;% csrf_token %&#125;</code>:
+                Protects submitted forms against CSRF attacks.
+            </li>
+        </ul>
+
+        <h3>4.5 CRUD Operations</h3>
+
+        <div class="feature-grid">
+            <div class="feature">
+                <h4>Create</h4>
+                <p>Add new tasks to the database.</p>
+            </div>
+            <div class="feature">
+                <h4>Read</h4>
+                <p>Retrieve and display existing tasks.</p>
+            </div>
+            <div class="feature">
+                <h4>Update</h4>
+                <p>Change task completion status.</p>
+            </div>
+            <div class="feature">
+                <h4>Delete</h4>
+                <p>Remove tasks from the database.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="card" id="setup">
+        <h2>05. Installation and Setup</h2>
+
+        <h3>Step 1: Navigate to the Experiment Directory</h3>
+
+        <pre><code>cd "Lab\EXPERIMENT 15"</code></pre>
+
+        <h3>Step 2: Create and Activate Virtual Environment</h3>
+
+        <pre><code>python -m venv venv
+.\venv\Scripts\Activate.ps1</code></pre>
+
+        <h3>Step 3: Install Django</h3>
+
+        <pre><code>pip install django</code></pre>
+
+        <h3>Step 4: Create Project and Application</h3>
+
+        <p>These commands are required only when creating a new project.</p>
+
+        <pre><code>django-admin startproject todo_project .
+python manage.py startapp todo</code></pre>
+
+        <h3>Step 5: Apply Database Migrations</h3>
+
+        <pre><code>python manage.py makemigrations todo
+python manage.py migrate</code></pre>
+
+        <h3>Step 6: Create Administrator</h3>
+
+        <pre><code>python manage.py createsuperuser</code></pre>
+
+        <h3>Step 7: Run System Checks and Tests</h3>
+
+        <pre><code>python manage.py check
+python manage.py test</code></pre>
+
+        <h3>Step 8: Start the Development Server</h3>
+
+        <pre><code>python manage.py runserver</code></pre>
+
+        <div class="notice">
+            <strong>Local Application URL:</strong>
+            <p>
+                <a href="http://127.0.0.1:8000/">
+                    http://127.0.0.1:8000/
+                </a>
+            </p>
+            <p>The local URL requires a running Django server.</p>
+        </div>
+    </section>
+
+    <section class="card" id="structure">
+        <h2>06. Project Structure</h2>
+
+        <pre><code>EXPERIMENT 15/
+├── manage.py
+├── db.sqlite3
+├── requirements.txt
+├── todo_project/
+│   ├── __init__.py
+│   ├── settings.py
+│   ├── urls.py
+│   ├── asgi.py
+│   └── wsgi.py
+├── todo/
+│   ├── admin.py
+│   ├── apps.py
+│   ├── models.py
+│   ├── tests.py
+│   ├── urls.py
+│   ├── views.py
+│   ├── migrations/
+│   │   └── 0001_initial.py
+│   ├── static/todo/
+│   │   └── style.css
+│   └── templates/todo/
+│       ├── base.html
+│       ├── navbar.html
+│       ├── task_list.html
+│       └── add_task.html
+├── static/
+├── index.html
+├── style.css
+└── README.md</code></pre>
+
+        <p>
+            The structure illustrates the Django architecture
+            described in the lab report, together with the
+            standalone report website files.
+        </p>
+    </section>
+
+    <section class="card" id="implementation">
+        <h2>07. Code Implementation</h2>
+
+        <h3>7.1 Database Model — models.py</h3>
+
+        <pre><code>from django.db import models
+
+class Task(models.Model):
+    title = models.CharField(max_length=200)
+    completed = models.BooleanField(default=False)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return self.title</code></pre>
+
+        <p>
+            The Task model stores the task title, completion status
+            and creation timestamp.
+        </p>
+
+        <h3>7.2 Admin Registration — admin.py</h3>
+
+        <pre><code>from django.contrib import admin
+from .models import Task
+
+@admin.register(Task)
+class TaskAdmin(admin.ModelAdmin):
+    list_display = ('title', 'completed', 'created_at')
+    list_filter = ('completed', 'created_at')
+    search_fields = ('title',)</code></pre>
+
+        <h3>7.3 Application Views — views.py</h3>
+
+        <pre><code>from django.shortcuts import render, redirect, get_object_or_404
+from .models import Task
+
+def task_list(request):
+    tasks = Task.objects.all().order_by('-created_at')
+    return render(request, 'todo/task_list.html', {'tasks': tasks})
+
+def add_task(request):
+    if request.method == 'POST':
+        title = request.POST.get('title')
+        if title:
+            Task.objects.create(title=title.strip())
+        return redirect('task_list')
+    return render(request, 'todo/add_task.html')
+
+def toggle_task(request, task_id):
+    task = get_object_or_404(Task, id=task_id)
+    task.completed = not task.completed
+    task.save()
+    return redirect('task_list')
+
+def delete_task(request, task_id):
+    task = get_object_or_404(Task, id=task_id)
+    task.delete()
+    return redirect('task_list')</code></pre>
+
+        <h3>7.4 Application Routing — todo/urls.py</h3>
+
+        <pre><code>from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('', views.task_list, name='task_list'),
+    path('add/', views.add_task, name='add_task'),
+    path('toggle/&lt;int:task_id&gt;/', views.toggle_task, name='toggle_task'),
+    path('delete/&lt;int:task_id&gt;/', views.delete_task, name='delete_task'),
+]</code></pre>
+
+        <h3>7.5 Project Routing — todo_project/urls.py</h3>
+
+        <pre><code>from django.contrib import admin
+from django.urls import path, include
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('', include('todo.urls')),
+]</code></pre>
+
+        <div class="notice">
+            <strong>Security Note:</strong>
+            The above code reflects the original lab report.
+            In production applications, update and delete operations
+            should require POST or another appropriate state-changing
+            HTTP method with CSRF protection.
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>08. Lab Assignment Extensions</h2>
+
+        <h3>8.1 Static File Configuration</h3>
+
+        <p>
+            Custom CSS provides styled cards, buttons, forms,
+            responsive layouts and task completion indicators.
+        </p>
+
+        <pre><code>STATIC_URL = 'static/'
+
+STATICFILES_DIRS = [
+    BASE_DIR / 'static'
+]</code></pre>
+
+        <h3>8.2 Template Inheritance and Inclusion</h3>
+
+        <pre><code>&#123;% load static %&#125;
+
+&lt;link rel="stylesheet"
+      href="&#123;% static 'todo/style.css' %&#125;"&gt;
+
+&#123;% include 'todo/navbar.html' %&#125;
+
+&lt;main class="container"&gt;
+    &#123;% block content %&#125;
+    &#123;% endblock %&#125;
+&lt;/main&gt;</code></pre>
+
+        <ul>
+            <li>
+                <strong>base.html:</strong>
+                Provides the common application layout.
+            </li>
+            <li>
+                <strong>navbar.html:</strong>
+                Provides reusable navigation.
+            </li>
+            <li>
+                <strong>task_list.html:</strong>
+                Displays all tasks.
+            </li>
+            <li>
+                <strong>add_task.html:</strong>
+                Provides the task creation form.
+            </li>
+        </ul>
+    </section>
+
+    <section class="card" id="testing">
+        <h2>09. Observation and Testing</h2>
+
+        <p>
+            The following results are recorded in the supplied lab report.
+        </p>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Operation</th>
+                        <th>Method</th>
+                        <th>URL</th>
+                        <th>Observed Outcome</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Read Tasks</td>
+                        <td>GET</td>
+                        <td>/</td>
+                        <td>Displays saved tasks</td>
+                        <td><span class="status">200 OK</span></td>
+                    </tr>
+                    <tr>
+                        <td>Display Form</td>
+                        <td>GET</td>
+                        <td>/add/</td>
+                        <td>Displays task creation form</td>
+                        <td><span class="status">200 OK</span></td>
+                    </tr>
+                    <tr>
+                        <td>Create Task</td>
+                        <td>POST</td>
+                        <td>/add/</td>
+                        <td>Stores task in SQLite</td>
+                        <td><span class="status">302 Found</span></td>
+                    </tr>
+                    <tr>
+                        <td>Update Task</td>
+                        <td>GET</td>
+                        <td>/toggle/&lt;id&gt;/</td>
+                        <td>Changes completion status</td>
+                        <td><span class="status">302 Found</span></td>
+                    </tr>
+                    <tr>
+                        <td>Delete Task</td>
+                        <td>GET</td>
+                        <td>/delete/&lt;id&gt;/</td>
+                        <td>Removes task</td>
+                        <td><span class="status">302 Found</span></td>
+                    </tr>
+                    <tr>
+                        <td>Admin Panel</td>
+                        <td>GET</td>
+                        <td>/admin/</td>
+                        <td>Displays administrative interface</td>
+                        <td><span class="status">200 OK</span></td>
+                    </tr>
+                    <tr>
+                        <td>Unit Tests</td>
+                        <td>CLI</td>
+                        <td>manage.py test</td>
+                        <td>6 tests reported successful in 0.038s</td>
+                        <td><span class="status">Passed</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="card" id="challenges">
+        <h2>10. Challenges and Solutions</h2>
+
+        <div class="challenge">
+            <h3>CSRF Protection</h3>
+            <p>
+                <strong>Challenge:</strong> Form submission without
+                CSRF verification resulted in a 403 Forbidden error.
+            </p>
+            <p>
+                <strong>Solution:</strong> Added
+                <code>&#123;% csrf_token %&#125;</code>
+                inside the POST form.
+            </p>
+        </div>
+
+        <div class="challenge">
+            <h3>Template Directory Precedence</h3>
+            <p>
+                <strong>Challenge:</strong> Templates with identical
+                names may cause conflicts between applications.
+            </p>
+            <p>
+                <strong>Solution:</strong> Used namespaced templates
+                inside the todo/templates/todo directory.
+            </p>
+        </div>
+
+        <div class="challenge">
+            <h3>Static File Resolution</h3>
+            <p>
+                <strong>Challenge:</strong> CSS files failed to load
+                when incorrect static file paths were used.
+            </p>
+            <p>
+                <strong>Solution:</strong> Configured static file
+                directories and used Django's static template tag.
+            </p>
+        </div>
+    </section>
+
+    <section class="card" id="conclusion">
+        <h2>11. Conclusion</h2>
+
+        <p>
+            This experiment demonstrates the development of a
+            web-based To-Do application using Django and SQLite.
+            It illustrates the Model-View-Template architecture,
+            database migrations, ORM operations, CRUD functionality,
+            template modularization and static file management.
+        </p>
+
+        <p>
+            The experiment provides practical understanding of
+            server-side web development and the integration of
+            frontend interfaces with backend application logic.
+        </p>
+    </section>
+
+    <section class="card project-links">
+        <h2>Project Resources</h2>
+
+        <p>
+            Explore the original Django implementation
+            and its supporting documentation.
+        </p>
+
+        <a class="button"
+           href="https://github.com/mittalaayushi29/BackendDevelopment/tree/main/Lab/EXPERIMENT%2015">
+            View Source Code
+        </a>
+
+        <a class="button secondary"
+           href="https://mittalaayushi29.github.io/BackendDevelopment/">
+            Back to Repository
+        </a>
+
+        <p class="small-note">
+            This GitHub Pages website displays the laboratory report.
+            The actual Django application requires a Python server
+            and SQLite database.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <h3>Backend Development Laboratory</h3>
+    <p>Aayushi Mittal | SAP ID: 590012595</p>
+    <p>UPES Dehradun</p>
+    <p>Experiment 15 — Django To-Do Application</p>
+</footer>
+
+</body>
+</html>
