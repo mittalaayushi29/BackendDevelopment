@@ -2,6 +2,8 @@
 
 ## Backend Development – End Semester Examination
 
+[View Project Source on GitHub](https://github.com/mittalaayushi29/BackendDevelopment/tree/main/Lab/END%20EXAM)
+
 A **Todo Management Application** developed using **Node.js and Express.js**, containerized using **Docker** with persistent local storage.
 
 The application demonstrates CRUD operations, RESTful API development, Docker image creation, container execution, port mapping, and data persistence using Docker bind mounts.
@@ -58,7 +60,7 @@ END EXAM/
 ├── docker-data/
 │   └── todos.json
 │
-└── screenshots/
+└── screenshots/                 # Add actual evidence screenshots before submission
     ├── 01-docker-build.png
     ├── 02-running-container.png
     ├── 03-application.png
@@ -68,7 +70,7 @@ END EXAM/
     └── 07-data-restored.png
 ```
 
-**Note:** The `screenshots/` directory contains examination evidence captured during testing. The `node_modules/` directory is generated locally and excluded from version control.
+**Note:** The `screenshots/` directory is an intended location for examination evidence; include only screenshots you have actually captured. The `node_modules/` directory is generated locally and should be excluded from version control using `.gitignore`.
 
 ---
 
@@ -166,7 +168,7 @@ The server starts on port `3000`.
 
 Open the application in your browser:
 
-**http://localhost:3000**
+`http://localhost:3000` (available only on the computer running the Node.js server)
 
 Stop the application using `Ctrl + C` before starting the Docker container.
 
@@ -282,9 +284,9 @@ Server running on port 3000
 
 Open:
 
-**http://localhost:8080**
+`http://localhost:8080` (available only on the computer running the Docker container)
 
-The Todo application should be accessible through the browser.
+The Todo application should be accessible through the browser on the host machine. This is a **local URL**, not a public GitHub Pages deployment.
 
 ---
 
@@ -430,7 +432,7 @@ docker exec todo-app cat /app/data/todos.json
 
 Finally, refresh:
 
-**http://localhost:8080**
+`http://localhost:8080` (available only on the computer running the Docker container)
 
 ### Result
 
@@ -479,7 +481,7 @@ The application should be tested for the following functionality:
 
 ## Examination Evidence
 
-The submission includes screenshots demonstrating:
+Capture and include screenshots demonstrating:
 
 1. Successful Docker image build.
 2. Running Docker container using `docker ps`.
@@ -489,7 +491,7 @@ The submission includes screenshots demonstrating:
 6. New container created using the same volume.
 7. Previously saved data available after container recreation.
 
-Screenshots are stored in the `screenshots/` directory.
+Save the screenshots in the `screenshots/` directory after capturing them. Do not claim they are included until the files exist.
 
 ---
 
@@ -507,6 +509,18 @@ Through this project, the following concepts are demonstrated:
 - Docker bind mounts
 - Persistent data storage
 - Application testing and verification
+
+---
+
+## GitHub Pages and Local Access
+
+This project is a **Node.js/Express backend application**, so GitHub Pages cannot run it. GitHub can display the source code and this README, but the application must be started locally with Node.js or Docker, or deployed to a backend-capable host.
+
+- **Source code:** [END EXAM project folder](https://github.com/mittalaayushi29/BackendDevelopment/tree/main/Lab/END%20EXAM)
+- **Local Docker URL:** `http://localhost:8080` (only while the container is running)
+- **Local Node.js URL:** `http://localhost:3000` (only while the Node.js server is running)
+
+Do not use a GitHub Pages link to a CSS file, JavaScript file, or Django template as the live application URL.
 
 ---
 
